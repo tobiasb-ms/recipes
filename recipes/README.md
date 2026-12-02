@@ -39,6 +39,7 @@
 - [Lemon-Butter Side Sauce](lemon-butter-sauce.md)
 - [Ranch Dressing](ranch-dressing.md)
 - [Spicy-Sweet BBQ Sauce](spicy-sweet-bbq-sauce.md)
+- [Tzatziki](tzatziki.md)
 
 ## Sweets
 
