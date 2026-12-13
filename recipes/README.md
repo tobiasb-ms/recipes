@@ -30,7 +30,7 @@
 - [Glazed Carrots](glazed-carrots.md)
 - [Perfect Mashed Potatoes](perfect-mashed-potatoes.md)
 - [Potluck Potato Salad](potluck-potato-salad.md)
-- [Vinegar-Dill Cucumber Salad](vinegar-dill-cucumber-salad.md)
+- [Vinegar-Dill Cucumber and Tomato Salad](vinegar-dill-cucumber-salad.md)
 
 ## Sauces, dressings, and salsa
 

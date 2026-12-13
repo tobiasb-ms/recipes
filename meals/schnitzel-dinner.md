@@ -1,6 +1,6 @@
 # Schnitzel Dinner
 
-Crispy schnitzel with lemon-butter sauce and a tangy cucumber salad, with a schedule for serving everything together.
+Crispy schnitzel with lemon-butter sauce and a tangy cucumber and tomato salad, with a schedule for serving everything together.
 
 ## Servings
 
@@ -8,7 +8,7 @@ About 3 servings, with scaling guidance for 6.
 
 ## Recipes
 
-- [Vinegar-Dill Cucumber Salad](../recipes/vinegar-dill-cucumber-salad.md)
+- [Vinegar-Dill Cucumber and Tomato Salad](../recipes/vinegar-dill-cucumber-salad.md)
 - [Lemon-Butter Side Sauce](../recipes/lemon-butter-sauce.md)
 - Your preferred schnitzel recipe
 
@@ -47,12 +47,12 @@ Allow about 2 hours 5 minutes, including passive salad time. Times below count b
 
 ### Serve
 
-- Toss the cucumber salad again and bring it to the table.
+- Cut the tomatoes, gently fold them into the cucumber salad, and bring it to the table.
 - Serve the schnitzels promptly with sauce on the side and lemon wedges if desired.
 
 ## Batching Tips
 
-- **Salad first**: Make it 2–4 hours ahead and refrigerate. Drain excess liquid before serving if needed.
+- **Salad first**: Dress the cucumbers and onion 2–4 hours ahead and refrigerate. Drain excess liquid if needed, then cut and add the tomatoes just before serving.
 - **Avoid crowding**: Fry only as many cutlets as fit comfortably in the pan. A short hold on a rack keeps the coating crisper than stacking them.
 - **Sauce last**: It is best freshly finished. If it thickens while waiting, loosen it with a splash of water and warm gently.
 - **For a larger group**: Plan more frying batches rather than filling the pan more tightly.
@@ -61,9 +61,9 @@ Allow about 2 hours 5 minutes, including passive salad time. Times below count b
 
 Use the linked recipes for exact salad and sauce quantities, and your schnitzel recipe for meat, breading, and oil. This checklist covers the components, not measured quantities for the missing schnitzel recipe.
 
-- **For about 3 people**: Use the cucumber salad's 4-person variation (2 cucumbers and ⅓ onion, with the dressing reduced by one-third). The full sauce recipe serves 6–8, so expect extra sauce or make a smaller batch.
+- **For about 3 people**: Use the salad's 4-person variation (2 cucumbers, 2 medium tomatoes, and ⅓ onion, with the dressing reduced by one-third). The full sauce recipe serves 6–8, so expect extra sauce or make a smaller batch.
 - **For 6 people**: Make the full cucumber salad and sauce recipes; scale your schnitzel recipe to 6 servings.
 - **Schnitzel**: Cutlets, flour, eggs, breadcrumbs, neutral frying oil, and seasonings from your recipe.
-- **Salad**: Cucumbers, onion, vinegar, sugar, neutral oil, Dijon mustard, dried dill, salt, and black pepper.
+- **Salad**: Cucumbers, tomatoes, onion, vinegar, sugar, neutral oil, Dijon mustard, dried dill, salt, and black pepper.
 - **Sauce**: Chicken stock or Better Than Bouillon concentrate, butter, lemons, salt, black pepper, and optional cornstarch.
 - **Optional sides**: Potato salad, parsley potatoes, or spätzle.
