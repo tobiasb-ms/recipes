@@ -14,6 +14,7 @@
 
 ## Main dishes
 
+- [Barbara Reding's Prime Rib Roast](barbara-redings-prime-rib-roast.md)
 - [Cottage Pie](cottage-pie.md) — topping quantity and simmer time still being refined
 - [Crispy Chicken](crispy-chicken.md)
 - [Garlic Parmesan Chicken](garlic-parmesan-chicken.md)
