@@ -22,6 +22,7 @@
 - [Keftedes (Greek Meatballs)](keftedes-greek-meatballs.md)
 - [Lemon-Parmesan Chicken Orzo](lemon-parmesan-chicken-orzo.md)
 - [Thai-ish Yellow Chicken Curry](thai-ish-yellow-chicken-curry.md) — extra-broth adjustment not yet tested
+- [Vivian's Meatballs](vivians-meatballs.md)
 
 ## Sides and salads
 
