@@ -31,6 +31,7 @@
 - [Boiled Eggs](boiled-eggs.md)
 - [Double-Fried Yukon Gold Fries](double-fried-yukon-gold-fries.md)
 - [Glazed Carrots](glazed-carrots.md)
+- [Jeanne's Funeral Potatoes](jeannes-funeral-potatoes.md)
 - [Perfect Mashed Potatoes](perfect-mashed-potatoes.md)
 - [Potluck Potato Salad](potluck-potato-salad.md)
 - [Vinegar-Dill Cucumber and Tomato Salad](vinegar-dill-cucumber-salad.md)
