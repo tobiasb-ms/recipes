@@ -5,6 +5,7 @@
 ## Soups and stews
 
 - [Beef Chili with Smoked Paprika](beef-chili.md)
+- [Beef Stew](beef-stew.md) — not yet kitchen-tested here
 - [Chicken and Dumplings](chicken-and-dumplings.md)
 - [Chicken Soup with Rice](chicken-soup-with-rice.md)
 - [Chicken Thigh Stew](chicken-thigh-stew.md)
