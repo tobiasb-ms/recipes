@@ -47,6 +47,7 @@
 
 ## Sweets
 
+- [7-Up Pound Cake](7-up-pound-cake.md)
 - [Peanut Butter Scotcheroos](peanut-butter-scotcheroos.md)
 
 ## Drinks
