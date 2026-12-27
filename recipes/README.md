@@ -48,3 +48,7 @@
 ## Sweets
 
 - [Peanut Butter Scotcheroos](peanut-butter-scotcheroos.md)
+
+## Drinks
+
+- [John's Tom & Jerry](johns-tom-and-jerry.md)
